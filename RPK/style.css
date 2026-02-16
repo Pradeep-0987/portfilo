@@ -1,0 +1,106 @@
+:root {
+    --bg: #0a0e27;
+    --neon-blue: #00f5ff;
+    --neon-pink: #ff2e88;
+    --text: #e8eef2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Syne', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+.background {
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at top right, rgba(0,245,255,0.2), transparent 60%),
+                radial-gradient(circle at bottom left, rgba(255,46,136,0.2), transparent 60%);
+    z-index: -1;
+}
+
+header {
+    padding: 2rem;
+}
+
+.logo {
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--neon-blue);
+    font-size: 1.3rem;
+}
+
+.hero {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, var(--neon-blue), var(--neon-pink));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero button {
+    margin-top: 2rem;
+    padding: 1rem 2rem;
+    background: linear-gradient(90deg, var(--neon-blue), var(--neon-pink));
+    border: none;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    transform: scale(1.1);
+}
+
+.section {
+    padding: 4rem 2rem;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(0,245,255,0.3);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-top: 1rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.grid div {
+    padding: 1rem;
+    background: rgba(0,245,255,0.1);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.contact-card p {
+    font-family: 'JetBrains Mono', monospace;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    color: gray;
+}
